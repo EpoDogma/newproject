@@ -1,0 +1,11 @@
+{
+  "name": "newproject",
+  "version": "1.0.0",
+  "description": "A new project where I will be using Node JS with Express, and either Prisma or MongoDB.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Dakota Bell",
+  "license": "ISC"
+}
